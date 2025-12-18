@@ -1,0 +1,7 @@
+{
+  "name": "ForebetPro",
+  "description": "A high-performance football prediction dashboard that aggregates daily match tips from Forebet, Statarea, and Footystats using advanced AI search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
